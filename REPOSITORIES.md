@@ -3,6 +3,43 @@
 One organisation, five layers. Each repository has one job, one owner and one
 visibility rule. Names follow `ete-<what it is>`.
 
+## How the repositories fit together
+
+```mermaid
+flowchart TB
+  subgraph Core [Core · private]
+    CS[ete-core-stack<br/>guardrail · attestation · executive]
+    ND[ete-ndfield<br/>distance fields · geodesics · emulation]
+    HS[ete-hyperbolic-scene<br/>scene structure · exact queries]
+    SC[ete-safety-case<br/>standards · failure probability]
+  end
+  subgraph Product [Product · private]
+    ST[ete-studio<br/>interface]
+    FD[ete-field<br/>field app]
+  end
+  subgraph Research [Research]
+    ML[ete-ml<br/>notebooks]
+    GV[ete-governance<br/>ontology · rule packs]
+  end
+  subgraph Public [Public]
+    WEB[etespatial · main-web]
+    INC[ete-incubator]
+  end
+  ML -- working code graduates --> CS
+  ML --> ND
+  GV -- versioned rules, fingerprints --> CS
+  HS -- which fields to evaluate --> ND
+  ND -- clearances, certified routes --> CS
+  CS -- verdicts, signed records --> ST
+  CS --> FD
+  ND -- emulation evidence --> SC
+  CS -- invariants, proofs --> SC
+  SC -- results, never code --> WEB
+```
+
+Arrows show what flows: rules and research flow into the core, the core
+feeds the product, and only results reach the public sites.
+
 ## The map
 
 | Layer | Repository | Visibility | Holds | Status |

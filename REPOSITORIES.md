@@ -21,7 +21,9 @@ visibility rule. Names follow `ete-<what it is>`.
 | | `ete-incubator` | Public | Incubator and fellowship programme | Existing |
 | | `ete-instrument` | Public or private | The instrument (decide by what it contains) | Existing; confirm |
 | | `ete-agentic` | Private | Agentic retrieval experiments | Existing; confirm, or fold into ete-ml |
-| **Organisation** | `.github` | Public | This map, the organisation profile, shared contributing and security policy, PR template | New |
+| | `geometric-safety` | Private | Unknown to this map | Existing; confirm, or archive if it duplicates ete-ndfield |
+| | `ete-spatial-governance-demo` | Private | A demo of the governance interface | Existing; confirm, or fold into ete-studio |
+| **Organisation** | `.github` (rename from `ete-institute-.github`) | Public | This map, the organisation profile, shared contributing and security policy, PR template | New |
 
 ## Rules
 

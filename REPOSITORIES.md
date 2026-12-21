@@ -28,7 +28,7 @@ flowchart LR
     SC[ete-safety-case<br/>failure probability, standards]
   end
   subgraph Show [5 · Show]
-    SA[ete-spatial-audit<br/>the studio: review in the browser]
+    SA[ete-spatial-audit<br/>site safety monitor, agent runs, 3D studio]
   end
   GV -- ete.rulepack --> CS
   HS -- which fields to evaluate --> ND
@@ -49,7 +49,7 @@ flowchart LR
 | 3 Check and record | `ete-core-stack` | Decide PASS / ESCALATE / BLOCK; sign and chain every verdict. Lean spec in `formal/`; adapters for GeoJSON, AIS, NODE ROS, IFC | clearances + telemetry → `ete.commit/1`, `ete.evidence` |
 | 4 Judge | `ete-intent` | Was the outcome part of the agent's own plan, or an operator's? | `ete.evidence` → `ete.intent-space.v1` |
 | 4 Judge | `ete-safety-case` | How likely the safety function is to fail, and which standards ask for what | proofs + emulation → safety case |
-| 5 Show | `ete-spatial-audit` | The studio: replay a run, see each verdict, verify the receipts | all of the above → `ete.witness.v1` |
+| 5 Show | `ete-spatial-audit` | [Live](https://ete-institute.github.io/ete-spatial-audit/): the site safety monitor (plain 2D, for operators), agent-run audits (NVIDIA NOCA logs) and the 3D research studio; one shared verdict engine; verify the receipts | all of the above → `ete.witness.v1` |
 
 ## Formats
 
@@ -60,6 +60,7 @@ flowchart LR
 | `ete.evidence.v1` | ete-spatial-audit today; ete-core-stack next | ete-intent | ete-spatial-audit `dist/` |
 | `ete.intent-space.v1` | ete-intent | ete-spatial-audit | `ete-intent/intent/space.py` |
 | `ete.witness.v1` | ete-spatial-audit | ete-safety-case, auditors | ete-spatial-audit `dist/` |
+| `ete.agent-evidence.v1` | ete-spatial-audit (agent runs) | any verifier | ete-spatial-audit `dist/agent-run.js` |
 
 Arrows in the chart show the intended flow; "next" in this table marks where a repository does not yet read or write the format. Next step: one `formats/` folder in this repository holding a JSON Schema per
 format, with a test in each repository that its output validates.

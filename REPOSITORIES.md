@@ -107,6 +107,6 @@ never the method's code.
 | Area | Owner |
 | --- | --- |
 | Rules, judgment, thesis | Yidi |
-| Geometry, check and record | Mihai, Rudy |
+| Geometry, check and record | Mihai, *publius |
 | Studio and servers | César |
 | Public sites | Sergio |

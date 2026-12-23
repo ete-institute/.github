@@ -1,4 +1,4 @@
-## ÉTÈ Institute · ÉTÈ Spatial
+## ÉTÈ Spatial
 
 We build the deployment layer for physical AI in critical infrastructure.
 Your permit becomes geometry, every machine move is checked against it, and
